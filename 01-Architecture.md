@@ -10,15 +10,18 @@ Architectural Layer and Steps:
   The system also allows users to provide important information such as the description of the item, location where it was found,the date and time and a picture if available. This information makes it easier to identify and return lost items to their rightful owners.
 
   API/ROUTES
+  
   The API or Routes is responsible for receiving requests from users and directing them to the appropriate part of the system. For example, when a student wants to report a missing item, the system collects information such as the type of item, its description, the student's details and the last known location of the item. This information is then sent to the appropriate backend  section  for procecessing.
   
   BUSINESS LOGIC
+  
   This component is responsible for processing the information provided by the student. In our Lost and Found Management System, it checks reported items, searches for possible matching lost and found item. Its main purpose is to help student locate their missing items and ensure the recovered items are returned to their rightful owners.
 
   AUTH/MIDDLEWARE
     This is responsible for checking and controlling access to the system. In our Lost and Found Management System, it ensures that student login with valid details before accessing certain features. It protects student's information and prevent unauthorized people from accessing the system.
 
   DATA ACCESS LAYER
+  
     This is responsible for communicating with the database. In our Lost and Found Management System, it stores information about lost and found items, retrieves record and update information when an item is recovered or returned to its rightful owner.
 
 WHY I CHOSE THIS TECHNOLOGY
