@@ -1,4 +1,5 @@
 Member One Architecture
+
 Architectural Layer and Steps: 
  I am focusing on the Backend Application and Data Access Layer; This layer is responsible for handling reported items,searching for matching lost and found items, verifying ownership,and storing information in the database.
  
