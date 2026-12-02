@@ -21,12 +21,11 @@ Architectural Layer and Steps:
     This is responsible for checking and controlling access to the system. In our Lost and Found Management System, it ensures that student login with valid details before accessing certain features. It protects student's information and prevent unauthorized people from accessing the system.
 
   DATA ACCESS LAYER
-  
     This is responsible for communicating with the database. In our Lost and Found Management System, it stores information about lost and found items, retrieves record and update information when an item is recovered or returned to its rightful owner.
 
 WHY I CHOSE THIS TECHNOLOGY
 
-  I chose Node.js with Express because JavaScript is useful for handling backend operations.   Node.js helps process students's request, handle information submitted through the system, and communicate with the database
+  I chose Node.js with Express because JavaScript is useful for handling backend operations.   Node.js helps process students's request, handle information submitted through the system, and communicate with the database.
   I chose Express because it's makes it easier to create routes. It will help our Lost and Found Management System easier to develop, organize, and manage.
   Using Node.js and Express makes it easier for students to report  and find their missing items. we can also protect the student's personal information and prevent unauthorized access to their details.
 
